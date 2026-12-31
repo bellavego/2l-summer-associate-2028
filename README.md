@@ -1,33 +1,54 @@
 # 2L Summer Associate Programs, Summer 2028
 
-Summer 2028 summer associate programs at US law firms, for current 1Ls (JD class of 2029) applying for their 2L summer. Programs that cover both the 1L and the 2L summer are included. Read each posting for the class year it takes.
+Summer 2028 summer associate programs at US law firms, for current 1Ls (JD class of 2029) applying for their 2L summer.
 
-**70 jobs on this list are free to read in full.** Click a title, then Apply on its page takes you to the original posting. Apply needs a free account: one click with Google, no card.
+**70 jobs free to read.** Updated December 31, 2026, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.top-search).
 
-**Every job here is free today.** When a new one is posted, members see its employer and link 3 days before it is free here: [see the matching page on BellAveGo](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.top-new). Membership is free: sign in with Google, no card.
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.top-account).** Free account with Google, no card. You need it to apply.
 
-**132 open postings from 37 employers on our board** (70 different jobs; some are posted once per office) · updated December 31, 2026, once a day · [search and filter them](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.search)
+**Closing in the next 31 days (3 jobs)**
+
+- **Jan 4** · [2028 2L Summer Associate- Direct Apply](https://www.bellavego.com/jobs/brooks-pierce-2028-2l-summer-associate-direct-apply-90d2c9e?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.top-closing) · Brooks Pierce · Raleigh, NC +3
+- **Jan 15** · [2028 2L Summer Associate Program](https://www.bellavego.com/jobs/parker-poe-2028-2l-summer-associate-program-4505d38?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.top-closing) · Parker Poe · Charlotte, NC +2
+- **Jan 31** · [2028 2L Summer Associate](https://www.bellavego.com/jobs/o-melveny-and-myers-2028-2l-summer-associate-los-angeles-ee27e23?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.top-closing) · O'Melveny and Myers · Los Angeles, New York, Newport Beach +4
+- [More closing dates](#more-closing-dates)
+
+Jump to: [Open to 2Ls (69)](#open-to-2ls-69) · [Two summers: 1L in 2027 and 2L in 2028 (1)](#two-summers-1l-in-2027-and-2l-in-2028-1)
+
+**Newest free jobs**
+
+- [2028 2L Summer Associate](https://www.bellavego.com/jobs/stoel-rives-2028-2l-summer-associate-252cfc2?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.top-free) · Stoel Rives · Seattle, WA · posted Dec 26
+- [2028 2L Summer Associate](https://www.bellavego.com/jobs/levenfeld-pearlstein-2028-2l-summer-associate-e6bb113?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.top-free) · Levenfeld Pearlstein · Chicago, IL · $185K yearly rate · posted Dec 21
+- [2028 2L Summer Law Clerk - Northern Virginia](https://www.bellavego.com/jobs/pillsbury-2028-2l-summer-law-clerk-northern-virginia-bde2009?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.top-free) · Pillsbury · Northern, VA · posted Dec 21
+- [Summer Associate- 2L- Summer 2028](https://www.bellavego.com/jobs/tucker-ellis-summer-associate-2l-summer-2028-8b949d1?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.top-free) · Tucker Ellis · Cleveland, OH · $180K yearly rate · posted Dec 18
+- [2028 2L Summer Associate](https://www.bellavego.com/jobs/robinson-and-cole-2028-2l-summer-associate-030e02f?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.top-free) · Robinson and Cole · New York, NY +3 · $165K-$175K yearly rate · posted Dec 18
+
+**Closest lists:** [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) · [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027) · [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships)
+
+Programs that cover both the 1L and the 2L summer are included. Read each posting for the class year it takes.
+
+**132 open postings from 37 employers on our board** (70 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Greenberg Traurig (19), Holland and Hart (4), Williams Mullen (4), Pillsbury (3), Stradley Ronon (3), Benesch (2). 45 postings state pay and 39 state a closing date.
 
-Jump to: [Closing soonest](#closing-soonest) · [Open to 2Ls (69)](#open-to-2ls-69) · [Two summers: 1L in 2027 and 2L in 2028 (1)](#two-summers-1l-in-2027-and-2l-in-2028-1)
-
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-## Closing soonest
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/2l-summer-associate-2028/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+
+## More closing dates
 
 | Closes | Employer | Roles |
 |---|---|---|
-| Jan 4 | Brooks Pierce | [2028 2L Summer Associate- Direct Apply](https://www.bellavego.com/jobs/brooks-pierce-2028-2l-summer-associate-direct-apply-90d2c9e?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.closing) |
-| Jan 15 | Parker Poe | [2028 2L Summer Associate Program](https://www.bellavego.com/jobs/parker-poe-2028-2l-summer-associate-program-4505d38?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.closing) |
-| Jan 31 | O'Melveny and Myers | [2028 2L Summer Associate](https://www.bellavego.com/jobs/o-melveny-and-myers-2028-2l-summer-associate-los-angeles-ee27e23?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.closing) |
 | Feb 1 | Quinn Emanuel | [2028 Summer Associate](https://www.bellavego.com/jobs/quinn-emanuel-2028-silicon-valley-summer-associate-13fa6fe?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.closing) |
 | Feb 4 | Holland and Hart | [2028 Summer Clerk - Business Litigation](https://www.bellavego.com/jobs/holland-and-hart-2028-summer-clerk-business-litigation-boise-499ee56?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.closing)<br>[2028 Summer Clerk - Corporate](https://www.bellavego.com/jobs/holland-and-hart-2028-summer-clerk-corporate-denver-c6a7ccb?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.closing)<br>[2028 Summer Clerk - EENR](https://www.bellavego.com/jobs/holland-and-hart-2028-summer-clerk-eenr-boise-843932b?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.closing)<br>[+1 more](https://www.bellavego.com/firms/holland-and-hart/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.closing-more) |
 | Feb 5 | Barclay Damon | [2028 2L Summer Associate Positions (Albany, Boston, Buffalo, Rochester, and…](https://www.bellavego.com/jobs/barclay-damon-2028-2l-summer-associate-positions-albany-boston-buffalo-rochester-and-974caa4?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.closing) |
 | Mar 1 | Proskauer | [Proskauer 2028 Summer Associate](https://www.bellavego.com/jobs/proskauer-proskauer-new-york-2028-summer-associate-4d875df?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.closing) |
 | Mar 1 | Quinn Emanuel | [2028 Summer Associate](https://www.bellavego.com/jobs/quinn-emanuel-2028-san-francisco-summer-associate-ce1bec9?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.closing) |
+| Mar 5 | Sullivan and Cromwell | [2028 2L Summer Associate Program](https://www.bellavego.com/jobs/sullivan-and-cromwell-2028-2l-summer-associate-program-fa95975?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.closing) |
+| Mar 31 | Milbank | [2028 2L Summer Associate](https://www.bellavego.com/jobs/milbank-new-york-2028-2l-summer-associate-d180e26?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.closing) |
+| Mar 31 | Proskauer | [Proskauer 2028 Summer Associate](https://www.bellavego.com/jobs/proskauer-proskauer-los-angeles-2028-summer-associate-90ba78f?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.closing) |
 
-Dates are the ones employers state in their own postings; most state none. Later dates are marked in the tables below. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.deadlines).
+Dates are the ones employers state in their own postings; most state none. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.deadlines).
 
 ## Open to 2Ls (69)
 
@@ -142,4 +163,4 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/2l-summer-associate-2028/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/2l-summer-associate-2028/issues/new).
