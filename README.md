@@ -25,15 +25,9 @@ Jump to: [Open to 2Ls (69)](#open-to-2ls-69) · [Two summers: 1L in 2027 and 2L 
 
 **Closest lists:** [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) · [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027) · [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships)
 
-Programs that cover both the 1L and the 2L summer are included. Read each posting for the class year it takes.
-
-**132 open postings from 37 employers on our board** (70 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Greenberg Traurig (19), Holland and Hart (4), Williams Mullen (4), Pillsbury (3), Stradley Ronon (3), Benesch (2). 45 postings state pay and 39 state a closing date.
-
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/2l-summer-associate-2028/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+Programs that cover both the 1L and the 2L summer are included. Read each posting for the class year it takes.
 
 ## More closing dates
 
@@ -129,6 +123,14 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | Employer | Role | Location | Posted | Link |
 |---|---|---|---|---|
 | Marshall Gerstein | [2028 Summer Associate Program - Applications Open to 1L Students](https://www.bellavego.com/jobs/marshall-gerstein-2028-summer-associate-program-applications-open-to-1l-students-73824c7?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.role) | Chicago, IL | Nov 5 | [Apply](https://www.bellavego.com/jobs/marshall-gerstein-2028-summer-associate-program-applications-open-to-1l-students-73824c7?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.apply) |
+
+## This list in numbers
+
+**132 open postings from 37 employers on our board** (70 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Greenberg Traurig (19), Holland and Hart (4), Williams Mullen (4), Pillsbury (3), Stradley Ronon (3), Benesch (2). 45 postings state pay and 39 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/2l-summer-associate-2028/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
