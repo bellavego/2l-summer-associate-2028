@@ -4,7 +4,7 @@ Summer 2028 summer associate programs at US law firms, for current 1Ls (JD class
 
 **70 jobs free to read.** Updated January 1, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.top-search).
 
-**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.top-account).** Free account with Google, no card. You need it to apply.
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.top-account).** Free account with Google, no card. You need it to apply, and it shows the 7 newest roles here now ([titles](#new-in-the-last-3-days-7)).
 
 **Newest free jobs**
 
@@ -22,7 +22,7 @@ Summer 2028 summer associate programs at US law firms, for current 1Ls (JD class
 - **Feb 1** · [2028 Summer Associate](https://www.bellavego.com/jobs/quinn-emanuel-2028-silicon-valley-summer-associate-13fa6fe?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.top-closing) · Quinn Emanuel · Silicon Valley, CA
 - [More closing dates](#more-closing-dates)
 
-Jump to: [Open to 2Ls (69)](#open-to-2ls-69) · [Two summers: 1L in 2027 and 2L in 2028 (1)](#two-summers-1l-in-2027-and-2l-in-2028-1)
+Jump to: [Open to 2Ls (69)](#open-to-2ls-69) · [Two summers: 1L in 2027 and 2L in 2028 (1)](#two-summers-1l-in-2027-and-2l-in-2028-1) · [New in the last 3 days (7)](#new-in-the-last-3-days-7)
 
 **Closest lists:** [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) · [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027) · [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships)
 
@@ -118,15 +118,31 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | Foley and Lardner | [2L Litigation Summer Associate / Labor & Employment (Summer 2028)](https://www.bellavego.com/jobs/foley-and-lardner-2l-litigation-summer-associate-labor-employment-summer-2028-000791f?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.role) | Chicago, IL | $235K | Oct 12 | [Apply](https://www.bellavego.com/jobs/foley-and-lardner-2l-litigation-summer-associate-labor-employment-summer-2028-000791f?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.apply) |
 | [Dickinson Wright](https://www.bellavego.com/firms/dickinson-wright?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.firm) | [2L Summer Associate 2028](https://www.bellavego.com/jobs/dickinson-wright-2l-summer-associate-2028-b05b5b6?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.role) | Columbus, OH +10 | $150K-$205K | Aug 18 | [Apply](https://www.bellavego.com/jobs/dickinson-wright-2l-summer-associate-2028-b05b5b6?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.apply) |
 
+**7 newer jobs in this section** open to everyone within 3 days. With a free account you can apply now: [see them](#new-in-the-last-3-days-7).
+
 ## Two summers: 1L in 2027 and 2L in 2028 (1)
 
 | Employer | Role | Location | Posted | Link |
 |---|---|---|---|---|
 | Marshall Gerstein | [2028 Summer Associate Program - Applications Open to 1L Students](https://www.bellavego.com/jobs/marshall-gerstein-2028-summer-associate-program-applications-open-to-1l-students-73824c7?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.role) | Chicago, IL | Nov 5 | [Apply](https://www.bellavego.com/jobs/marshall-gerstein-2028-summer-associate-program-applications-open-to-1l-students-73824c7?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.apply) |
 
+## New in the last 3 days (7)
+
+These are the newest roles on our board. Each opens to everyone on the date in its row. Members see the employer and the link to apply now. **See it free** in a row opens that role: sign in with Google, no card.
+
+| Role | Location | Link |
+|---|---|---|
+| 2028 2L Summer Associate Program (DC) - ENRI | Washington, DC | [Opens Jan 4](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.locked) · [See it free](https://www.bellavego.com/sign-up?role=30be236&utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.locked-trial) |
+| 2028 2L Summer Associate Program (DC) - International Arbitration | Washington, DC | [Opens Jan 4](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.locked) · [See it free](https://www.bellavego.com/sign-up?role=9b2da8d&utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.locked-trial) |
+| 2028 2L Summer Associate Program (DC) - Litigation & Investigations | Washington, DC | [Opens Jan 4](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.locked) · [See it free](https://www.bellavego.com/sign-up?role=f369aa0&utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.locked-trial) |
+| 2028 2L Summer Associate Program (New York) | New York, NY | [Opens Jan 4](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.locked) · [See it free](https://www.bellavego.com/sign-up?role=39db443&utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.locked-trial) |
+| 2028 2L Summer Associate Program (Silicon Valley) - M&A/Tech | Silicon Valley, CA | [Opens Jan 4](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.locked) · [See it free](https://www.bellavego.com/sign-up?role=9146803&utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.locked-trial) |
+| 2028 2L Summer Associate | Philadelphia, Seattle, Minneapolis +5 | [Opens Jan 3](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.locked) · [See it free](https://www.bellavego.com/sign-up?role=6ed26c9&utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.locked-trial) |
+| 2028 Delaware 2L Summer Associate | Wilmington, DE | [Opens Jan 3](https://www.bellavego.com/internships/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.locked) · [See it free](https://www.bellavego.com/sign-up?role=3ec6869&utm_source=github&utm_medium=list&utm_campaign=2l-summer-associate-2028&utm_content=2l-summer-associate-2028.locked-trial) |
+
 ## This list in numbers
 
-**132 open postings from 37 employers on our board** (70 different jobs; some are posted once per office).
+**148 open postings from 39 employers on our board** (77 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Greenberg Traurig (19), Holland and Hart (4), Williams Mullen (4), Pillsbury (3), Stradley Ronon (3), Benesch (2). 46 postings state pay and 39 state a closing date.
 
